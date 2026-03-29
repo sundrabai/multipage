@@ -1,3 +1,225 @@
-.common-bg{
-    background-color: sienna;
+/* NAVBAR COLORS */
+.custom-navbar {
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
+}
+
+/* NAV LINK STYLE */
+.navbar .nav-link {
+  color: #fff !important;
+  margin: 0 12px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* HOVER EFFECT */
+.navbar .nav-link:hover {
+  color: #ffd700 !important;
+  transform: translateY(-3px);
+}
+
+/* UNDERLINE ANIMATION */
+.navbar .nav-link::after {
+  content: '';
+  width: 0%;
+  height: 2px;
+  background: #ffd700;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transition: 0.3s;
+}
+
+.navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+/* CAROUSEL IMAGE */
+.carousel-item img {
+  height: 90vh;
+  object-fit: cover;
+}
+
+/* DARK OVERLAY */
+.carousel-item::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  top: 0;
+  left: 0;
+}
+
+/* CAPTION STYLE */
+.custom-caption {
+  bottom: 30%;
+  z-index: 2;
+}
+
+.custom-caption h2 {
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.custom-caption p {
+  font-size: 18px;
+}
+
+/* SECTION BACKGROUND */
+.skills-section {
+  background: linear-gradient(135deg, #f8f9fa, #eef2ff);
+}
+
+/* CARD DESIGN */
+.skill-card {
+  border-radius: 20px;
+  transition: all 0.4s ease;
+  background: #ffffff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* ICON STYLE */
+.skill-icon {
+  font-size: 50px;
+  color: #0d6efd;
+  transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.skill-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+}
+
+/* TEXT ON HOVER */
+.skill-card:hover h5,
+.skill-card:hover p {
+  color: #ffffff;
+}
+
+/* ICON ON HOVER */
+.skill-card:hover .skill-icon {
+  color: #ffd700;
+  transform: scale(1.2);
+}
+
+/* HEADING */
+h2 {
+  font-weight: 700;
+}
+
+/* TEXT */
+p {
+  font-size: 14px;
+  color: #555;
+}
+/* SECTION BACKGROUND */
+.academic-section {
+  background: linear-gradient(135deg, #eef2ff, #f8f9fa);
+}
+
+/* CARD STYLE */
+.academic-card {
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: 0.4s;
+}
+
+/* CARD HOVER */
+.academic-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* LIST ITEMS */
+.academic-item {
+  border: none;
+  border-left: 5px solid #0d6efd;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  padding: 15px;
+  transition: 0.3s;
+}
+
+/* ITEM HOVER */
+.academic-item:hover {
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  color: white;
+  transform: translateX(8px);
+}
+
+/* TEXT COLOR ON HOVER */
+.academic-item:hover h5,
+.academic-item:hover p {
+  color: white;
+}
+
+/* BADGE STYLE */
+.badge {
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+/* PORTFOLIO BACKGROUND */
+.portfolio-section {
+  background: linear-gradient(135deg, #eef2ff, #f8f9fa);
+}
+
+/* PROJECT CARD */
+.project-card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+/* IMAGE */
+.project-card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+/* HOVER EFFECT */
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* TEXT HOVER */
+.project-card:hover h5 {
+  color: #0d6efd;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+  background: #ffffff;
+}
+
+/* CONTACT BOX */
+.contact-box {
+  border-radius: 15px;
+  background: #f8f9fa;
+  transition: 0.3s;
+}
+
+/* HOVER CONTACT */
+.contact-box:hover {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* INPUT */
+.form-control {
+  border-radius: 10px;
+}
+
+/* BUTTON */
+.btn-primary {
+  border-radius: 25px;
+}
+/* FOOTER SAME AS HEADER */
+.footer {
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
 }

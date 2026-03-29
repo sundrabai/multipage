@@ -3,246 +3,272 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Portfolio-sundri</title>
+    <title>Portfolio-sundru</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <link href="css/style.css" rel="stylesheet">
   </head>
   <body>
-   <nav class="navbar navbar-expand-lg common-bg">
+<nav class="navbar navbar-expand-lg navbar-dark shadow-sm sticky-top custom-navbar">
   <div class="container">
-    <i class="bi bi-person-fill" style="color:blue"></i>
-    <a class="navbar-brand fw-bold text-white " href="#" >Sundru</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold fs-4" href="#">
+      <i class="bi bi-person-circle me-2"></i>Sundru
+    </a>
+
+    <!-- Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
       <span class="navbar-toggler-icon"></span>
     </button>
+
+    <!-- Menu -->
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
+
         <li class="nav-item">
-            <i class="bi bi-house-add-fill"></i>
-          <a class="nav-link active text-white" aria-current="page" href="#" >Home</a>
+          <a class="nav-link active" href="#"><i class="bi bi-house-fill me-1"></i>Home</a>
         </li>
+
         <li class="nav-item">
-          <a class="nav-link text-white" href="#">about me</a>
+          <a class="nav-link" href="#"><i class="bi bi-person-fill me-1"></i>About</a>
         </li>
+
         <li class="nav-item">
-          <a class="nav-link text-white" href="#">Skills</a>
+          <a class="nav-link" href="#"><i class="bi bi-lightning-fill me-1"></i>Skills</a>
         </li>
+
         <li class="nav-item">
-          <a class="nav-link disabled text-white" aria-disabled="true">Academic</a>
+          <a class="nav-link" href="#"><i class="bi bi-mortarboard-fill me-1"></i>Academic</a>
         </li>
-         <li class="nav-item">
-          <a class="nav-link text-white" href="#">portfolio</a>
-        </li>
+
         <li class="nav-item">
-          <a class="nav-link disabled text-white" aria-disabled="true">Contact me</a>
+          <a class="nav-link" href="#"><i class="bi bi-briefcase-fill me-1"></i>Portfolio</a>
         </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#"><i class="bi bi-envelope-fill me-1"></i>Contact</a>
+        </li>
+
       </ul>
     </div>
+
   </div>
 </nav>
-<!--end of nav-->
-<div id="carouselExampleCaptions" class="carousel slide">
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 3"></button>
-  </div>
+
+
+<!-- CAROUSEL -->
+<div id="carouselExampleCaptions" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
   <div class="carousel-inner">
+
+    <!-- Slide 1 -->
     <div class="carousel-item active">
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRInwp3KwXrDSLlYu5VB6A5wwEG-yblJD_EOw&s" class="d-block w-100" alt="...">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>First slide label</h5>
-        <p>Some representative placeholder content for the first slide.</p>
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="d-block w-100">
+      <div class="carousel-caption custom-caption">
+        <h2>Web Developer</h2>
+        <p>Building modern and responsive websites</p>
       </div>
     </div>
+
+    <!-- Slide 2 -->
     <div class="carousel-item">
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-zm0AJOPHj3FI9kFNXoxWqzqHmiNLVwSr-A&s." class="d-block w-100" alt="...">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>Second slide label</h5>
-        <p>Some representative placeholder content for the second slide.</p>
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="d-block w-100">
+      <div class="carousel-caption custom-caption">
+        <h2>Data Analyst</h2>
+        <p>Transforming data into insights</p>
       </div>
     </div>
+
+    <!-- Slide 3 -->
     <div class="carousel-item">
-      <img src="https://png.pngtree.com/png-vector/20220101/ourmid/pngtree-butterfly-group-png-image-png-image_4147444.png" class="d-block w-100" alt="...">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>Third slide label</h5>
-        <p>Some representative placeholder content for the third slide.</p>
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" class="d-block w-100">
+      <div class="carousel-caption custom-caption">
+        <h2>Machine Learning</h2>
+        <p>Creating intelligent solutions</p>
       </div>
     </div>
-       <div class="carousel-item">
-      <img src="https://i.natgeofe.com/k/9acd2bad-fb0e-43a8-935d-ec0aefc60c2f/monarch-butterfly-grass.jpg"class="d-block w-100" alt="...">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>Third slide label</h5>
-        <p>Some representative placeholder content for the third slide.</p>
+
+    <!-- Slide 4 -->
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1537432376769-00a1e8c3a3a1" class="d-block w-100">
+      <div class="carousel-caption custom-caption">
+        <h2>Future Engineer</h2>
+        <p>Passionate about technology & innovation</p>
       </div>
     </div>
+
   </div>
+
+  <!-- Controls -->
   <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
+    <span class="carousel-control-prev-icon"></span>
   </button>
+
   <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
+    <span class="carousel-control-next-icon"></span>
   </button>
+
 </div>
 <!--end of carousel-->
 
-<div class="container-fluid">
+<div class="container-fluid py-5 bg-light">
   <div class="container">
-    <h3 class="text-center">About me</h3>
-    <div class="row">
 
-      <div class="col-md-4 text-center mx-auto">
-        <img src="https://i.pinimg.com/736x/ce/27/e0/ce27e0183f2e6d3c3962e792f10325ef.jpg"
-         class="img-fluid img-thumbnail rounded mx-auto d-block">
+    <h2 class="text-center mb-5 fw-bold">About Me</h2>
 
-        <div class="text-center">
-          <h3>hello ram bhakta</h3>
-          <h3 class="text-danger">My self Rambhakta hanuman</h3>
-          <p class="mb-5">
-           we excel in multiple programming languages slides with a fade transition instead of a slide.<br>
-           Depending on your carousel content (e.g., text only slides), you may want to add
-          </p>
-        </div>
+    <div class="row align-items-center">
 
+      <!-- IMAGE -->
+      <div class="col-md-5 text-center">
+        <img src="https://i.pravatar.cc/350?img=12"
+             class="img-fluid about-img shadow">
+      </div>
+
+      <!-- TEXT -->
+      <div class="col-md-7">
+        <h3 class="fw-bold">Hello, I'm Sundru 👋</h3>
+        <h5 class="text-primary mb-3">BCA Student | Data Analyst | ML Enthusiast</h5>
+
+        <p class="text-muted">
+          I am a passionate and dedicated student currently pursuing BCA, 
+          with strong interest in Data Analytics, Machine Learning, and Web Development.
+          I enjoy solving real-world problems using data-driven approaches and building modern web applications.
+        </p>
+
+        <p class="text-muted">
+          Currently doing an internship at <b>Digisnare Technologies LLP</b> 
+          where I am gaining practical industry experience and improving my technical skills.
+        </p>
+
+        <button class="btn btn-primary mt-3 px-4">Download Resume</button>
       </div>
 
     </div>
+
   </div>
 </div>
 <!--end of about me-->
-
-<div class="container-fluid bg-white py-5">
+<div class="container-fluid skills-section py-5">
   <div class="container">
-    <h3 class="text-center mb-4">Our skills</h3>
-    <p class="text-center mb-5">
-      we excel in multiple programming languages slides with a fade transition instead of a slide.<br>
-       Depending on your carousel content (e.g., text only slides), you may want to add
-       </p>
-       <div class="row g-4">
-       <!--skill 1-->
-        <div class="col-md-4">
-          <div class="card h- 100 text-center shadow-sm border-0">
-            <div class="card-body">
-              <div class="mb-3">
-                <i class="bi bi-2-circle-fill " style=" font-size: 60px;"></i>
-              </div>
-              <h5 class="card-title">Java</h5>
-              <p class="card-text"> Experties in python for web development ,machine learning></p>
-            </div>
 
-          </div>
+    <h2 class="text-center mb-3 fw-bold">My Skills</h2>
+    <p class="text-center mb-5 text-muted">
+      Skilled in programming, data analysis, and modern web development technologies.
+    </p>
+
+    <div class="row g-4">
+
+      <!-- Skill 1 -->
+      <div class="col-md-4">
+        <div class="card skill-card text-center p-4 border-0">
+          <i class="bi bi-code-slash skill-icon"></i>
+          <h5 class="mt-3">Java</h5>
+          <p>Strong understanding of OOP concepts and backend logic.</p>
         </div>
+      </div>
 
-         <!--skill 2-->
-        <div class="col-md-4">
-          <div class="card h- 100 text-center shadow-sm border-0">
-            <div class="card-body">
-              <div class="mb-3">
-                <i class="bi bi-3-circle-fill" style="font-size: 60px;"></i>
-              </div>
-              <h5 class="card-title">Data analytics</h5>
-              <p class="card-text"> Experties in python for web development ,machine learning></p>
-            </div>
-
-          </div>
+      <!-- Skill 2 -->
+      <div class="col-md-4">
+        <div class="card skill-card text-center p-4 border-0">
+          <i class="bi bi-bar-chart-line skill-icon"></i>
+          <h5>Data Analytics</h5>
+          <p>Python, Pandas, NumPy, Data Visualization.</p>
         </div>
+      </div>
 
-         <!--skill 3-->
-        <div class="col-md-4">
-          <div class="card h- 100 text-center shadow-sm border-0">
-            <div class="card-body">
-              <div class="mb-3">
-                <i class="bi bi-4-circle-fill" style="font-size: 60px;"></i>
-              </div>
-              <h5 class="card-title">CSS</h5>
-              <p class="card-text"> Experties in python for web development ,machine learning></p>
-            </div>
-
-          </div>
+      <!-- Skill 3 -->
+      <div class="col-md-4">
+        <div class="card skill-card text-center p-4 border-0">
+          <i class="bi bi-laptop skill-icon"></i>
+          <h5>Web Development</h5>
+          <p>HTML, CSS, Bootstrap, Responsive Design.</p>
         </div>
+      </div>
 
-         <!--skill 4-->
-        <div class="col-md-4">
-          <div class="card h- 100 text-center shadow-sm border-0">
-            <div class="card-body">
-              <div class="mb-3">
-                <i class="bi bi-4-circle-fill" style="font-size: 60px;"></i>
-              </div>
-              <h5 class="card-title">Sales</h5>
-              <p class="card-text"> Experties in python for web development ,machine learning></p>
-            </div>
-
-          </div>
+      <!-- Skill 4 -->
+      <div class="col-md-4">
+        <div class="card skill-card text-center p-4 border-0">
+          <i class="bi bi-gear skill-icon"></i>
+          <h5>Automation Testing</h5>
+          <p>Basic testing frameworks and QA concepts.</p>
         </div>
+      </div>
 
-         <!--skill 5-->
-        <div class="col-md-4">
-          <div class="card h- 100 text-center shadow-sm border-0">
-            <div class="card-body">
-              <div class="mb-3">
-                <i class="bi bi-5-circle-fill" style="font-size: 60px;"></i>
-              </div>
-              <h5 class="card-title">Automation test</h5>
-              <p class="card-text"> Experties in python for web development ,machine learning></p>
-            </div>
-
-          </div>
+      <!-- Skill 5 -->
+      <div class="col-md-4">
+        <div class="card skill-card text-center p-4 border-0">
+          <i class="bi bi-robot skill-icon"></i>
+          <h5>Machine Learning</h5>
+          <p>Model building, prediction & data preprocessing.</p>
         </div>
+      </div>
 
-         <!--skill 6-->
-        <div class="col-md-4">
-          <div class="card h- 100 text-center shadow-sm border-0">
-            <div class="card-body">
-              <div class="mb-3">
-                <i class="bi bi-6-circle-fill" style="font-size: 60px;"></i>
-              </div>
-              <h5 class="card-title">Digital marketing</h5>
-              <p class="card-text"> Experties in python for web development ,machine learning></p>
-            </div>
-
-          </div>
+      <!-- Skill 6 -->
+      <div class="col-md-4">
+        <div class="card skill-card text-center p-4 border-0">
+          <i class="bi bi-megaphone skill-icon"></i>
+          <h5>Digital Marketing</h5>
+          <p>SEO basics, content strategy & branding.</p>
         </div>
-        <!--end of box-->
+      </div>
 
-        <div class="container-fluid bg-white py-5">
+    </div>
+
+  </div>
+</div>
+
+
+
+<div class="container-fluid academic-section py-5">
   <div class="container">
 
     <!-- Heading -->
-    <h2 class="text-center mb-5">Academic Details</h2>
+    <h2 class="text-center mb-5 fw-bold">Academic Details</h2>
 
     <div class="row justify-content-center">
-
       <div class="col-md-8">
 
-        <!-- Card -->
-        <div class="card shadow p-4">
+        <div class="card academic-card p-4 border-0">
 
           <ul class="list-group list-group-flush">
 
-            <li class="list-group-item">
-              <h5>SSLC</h5>
-              <p class="mb-1">SSBV School</p>
-              <span class="text-success">85%</span>
+            <!-- SSLC -->
+            <li class="list-group-item academic-item">
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <h5>SSLC</h5>
+                  <p class="mb-1">SSBV School</p>
+                </div>
+                <span class="badge bg-success">85%</span>
+              </div>
             </li>
 
-            <li class="list-group-item">
-              <h5>PUC</h5>
-              <p class="mb-1">Aradhana College</p>
-              <span class="text-success">94%</span>
+            <!-- PUC -->
+            <li class="list-group-item academic-item">
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <h5>PUC</h5>
+                  <p class="mb-1">Aradhana College</p>
+                </div>
+                <span class="badge bg-success">94%</span>
+              </div>
             </li>
 
-            <li class="list-group-item">
-              <h5>BCA (Pursuing)</h5>
-              <p class="mb-1">SB University</p>
+            <!-- BCA -->
+            <li class="list-group-item academic-item">
+              <div>
+                <h5>BCA (Pursuing)</h5>
+                <p class="mb-1">SB University</p>
+              </div>
             </li>
 
-            <li class="list-group-item">
-              <h5>Internship</h5>
-              <p class="mb-1">Currently doing internship at Digisnare Technologies LLP</p>
+            <!-- Internship -->
+            <li class="list-group-item academic-item">
+              <div>
+                <h5>Internship</h5>
+                <p class="mb-1">Digisnare Technologies LLP</p>
+              </div>
             </li>
 
           </ul>
@@ -250,103 +276,109 @@
         </div>
 
       </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- PORTFOLIO -->
+<div class="container-fluid portfolio-section py-5">
+  <div class="container">
+
+    <h2 class="text-center mb-3 fw-bold">My Projects</h2>
+    <p class="text-center text-muted mb-5">Here are some of my machine learning and data analytics projects.</p>
+
+    <div class="row g-4">
+
+      <!-- Project 1 -->
+      <div class="col-md-3">
+        <div class="card project-card border-0">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" class="card-img-top">
+          <div class="card-body text-center">
+            <h5>Student Marks Prediction</h5>
+            <p>ML model to predict student performance.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-3">
+        <div class="card project-card border-0">
+          <img src="https://images.unsplash.com/photo-1581091012184-5c3d9e0a7f3f" class="card-img-top">
+          <div class="card-body text-center">
+            <h5>Eye Disease Detection</h5>
+            <p>AI-based medical image classification system.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-3">
+        <div class="card project-card border-0">
+          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa" class="card-img-top">
+          <div class="card-body text-center">
+            <h5>House Price Prediction</h5>
+            <p>Regression model for real estate pricing.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="col-md-3">
+        <div class="card project-card border-0">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d" class="card-img-top">
+          <div class="card-body text-center">
+            <h5>Bank Churn Prediction</h5>
+            <p>Predict customer churn using ML models.</p>
+          </div>
+        </div>
+      </div>
 
     </div>
+
   </div>
 </div>
 
 
-<div class="container-fluid bg-white py-5">
+<!-- CONTACT -->
+<div class="container-fluid contact-section py-5">
   <div class="container">
-    <h3 class="text-center mb-4">portfolio</h3>
-    <p class="text-center mb-5 wf-bold"></p>
-      
-       <div class="row g-4">
-       <!--skill 1-->
-        <div class="col-md-3">
-          <div class="card h- 100 text-center shadow-sm border-0">
-            <div class="card-body">
-              <div class="mb-3">
-              
-              </div>
-              <h5 class="card-title">Student marks predection</h5>
-              <p class="card-text"> Experties in python for web development ,machine learning</p>
-            </div>
 
-          </div>
-        </div>
+    <h2 class="text-center mb-5 fw-bold">Contact Me</h2>
 
-                <div class="col-md-3">
-          <div class="card h- 100 text-center shadow-sm border-0">
-            <div class="card-body">
-              <div class="mb-3">
-              
-              </div>
-              <h5 class="card-title">Eye diease dedection</h5>
-              <p class="card-text"> Experties in python for web development ,machine learning</p>
-            </div>
+    <div class="row g-4">
 
-          </div>
-        </div>
-                <div class="col-md-3">
-          <div class="card h- 100 text-center shadow-sm border-0">
-            <div class="card-body">
-              <div class="mb-3">
-                
-              </div>
-              <h5 class="card-title">House price predection</h5>
-              <p class="card-text"> Experties in python for web development ,machine learning </p>
-            </div>
+      <!-- MAP -->
+      <div class="col-md-6">
+        <iframe src="https://maps.google.com/maps?q=Karnataka&t=&z=13&ie=UTF8&iwloc=&output=embed"
+          width="100%" height="350" style="border-radius:15px;"></iframe>
+      </div>
 
-          </div>
-        </div>
-                <div class="col-md-3">
-          <div class="card h- 100 text-center shadow-sm border-0">
-            <div class="card-body">
-              <div class="mb-3">ro
-                
-              </div>
-              <h5 class="card-title">Bank churn predection</h5>
-              <p class="card-text"> Experties in python for web development ,machine learning </p>
-            </div>
+      <!-- FORM -->
+      <div class="col-md-6">
+        <div class="contact-box p-4">
 
-          </div>
-        </div>
-        <!--end of portfolio-->
+          <h5 class="mb-3">Get in Touch</h5>
 
-      <div class="container-fluid">
-        <div class="container">
-          <h3 class="text-center">Contact me</h3>
-   
-         <div class="row">
+          <input type="text" class="form-control mb-3" placeholder="Your Name">
+          <input type="email" class="form-control mb-3" placeholder="Your Email">
+          <input type="text" class="form-control mb-3" placeholder="Phone Number">
+          <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
 
-          <div class="col-md-6">
-          <div id="map">
-            <div class="contact-box map-box" style="height: 400px;">
-            <iframe
-            src="https://maps.app.goo.gl/EDdLXsTXznDLV3rH7"
-             width="600" height="600" style="border: 0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-            
-            
-            
-          </div>   
+          <button class="btn btn-primary w-100">Send Message</button>
+
         </div>
-       </div>
-        </div>
-         </div>
-          </div>  
-       <div class="col-md-6">
-        <div class="col-md-3">
-          <h3 class="text-danger fw=bold">Contact info</h3>
-          <h3>Address: Bangalore,india<br>  Contact No:7654786543 <br> Email:sun@gmail.com</h3>
-        </div>
-        </div>
-        </div>
-       </div>  
-       
-       <div class="col-md-3">
-        <input type="button"your name>
-       </div>
+      </div>
+
+    </div>
+
+ </div> <!-- end contact container -->
+</div> <!-- end contact section -->
+
+<!-- FOOTER (OUTSIDE) -->
+<div class="footer text-center py-3">
+  <p class="mb-0 text-white">© Designed by Sundru</p>
+</div>
 
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
